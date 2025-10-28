@@ -1,23 +1,6 @@
 package after_refactor;
 
-/**
- * Kelas {@code FoodOrder} digunakan untuk merepresentasikan pesanan makanan
- * dalam sistem pemesanan sederhana. Kelas ini menyimpan informasi tentang
- * nama makanan, harga satuan, jumlah pesanan, serta menyediakan method
- * untuk menghitung total harga, diskon, dan total akhir pembayaran.
- * <p>
- * Contoh penggunaan:
- * <pre>
- * FoodOrder order = new FoodOrder("Nasi Goreng", 15000, 2);
- * order.displayInfo();
- * </pre>
- * </p>
- *
- * @author Shonia Ardhy Prastiwi
- * @version 1.0
- */
 public class FoodOrder {
-
     /** Nama makanan yang dipesan */
     private String name;
 
